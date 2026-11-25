@@ -2,7 +2,7 @@
   "version": 2,
   "rules": [
     {
-      "domain_suffix": ["opencode.ai", "stencil.so"]
+      "domain_suffix": ["opencode.ai"]
     }
   ]
 }
